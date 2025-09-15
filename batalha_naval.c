@@ -37,7 +37,7 @@ int main() {
                 {2,8}, {3,8}, {4,8}, {3,7}, {3,9}
             }; // octaedro (9 posições)
             for (int k = 0; k < 9; k++) {
-                tabuleiro[matriz_octaedro[k][0]][matriz_octaedro[k][1]] = 6;
+                tabuleiro[matriz_octaedro[k][0]][matriz_octaedro[k][1]] = 5;
             }
 
             // IMPRIMINDO O TABULEIRO e os navios (1, 2, 3, 4)
